@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+type: software
+title: "Infinite ordered products in amenable groups"
+message: "Please cite the accompanying research note for the partial results."
+authors:
+  - family-names: Wang
+    given-names: Yuanhongde
+    alias: zianyan233
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: "Infinite ordered products in amenable groups"
+  authors:
+    - family-names: Wang
+      given-names: Yuanhongde
+  year: 2026
+  notes: "Research note on JAMS Question 8.6, partial results, 15 December 2026."

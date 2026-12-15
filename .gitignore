@@ -1,0 +1,9 @@
+**/.lake/
+*.aux
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+paper/*.log
+__pycache__/

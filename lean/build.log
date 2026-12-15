@@ -1,0 +1,7 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+ℹ [1845/1846] Built Rectangle (2.3s)
+info: Rectangle.lean:114:0: 'Rectangle.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Rectangle.lean:148:0: 'Rectangle.matchVisits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1846 jobs).
+'Rectangle.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangle.matchVisits' depends on axioms: [propext, Classical.choice, Quot.sound]

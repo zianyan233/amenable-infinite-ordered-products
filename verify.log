@@ -1,0 +1,19 @@
+k=3 deletion ideals=215, common-last diamonds=126, other diamonds=609
+all 15 nonempty word visits and pairing/thresholds k=2..8 checked
+S3 replay checked 216 triples and 64 subsets, with noncommuting elements
+compact test checked 864 conditional pairs with a fixed middle offset
+period-two obstruction to weighted invariant projection checked
+PASS (finite checks only)
+nonabelian phase order: 216 triples, 108 change under reversal
+dihedral: order 16, 8 fibers of size 2
+dihedral: order 32, 16 fibers of size 2
+dihedral: order 64, 32 fibers of size 2
+Heisenberg: order 64, 8 fibers of size 8
+Heisenberg: order 729, 27 fibers of size 27
+lamplighter: order 64, 8 fibers of size 8
+lamplighter: order 384, 24 fibers of size 16
+central generator test passed in 8 finite stages
+S3 tail fold: 5 uniform stages, 10000 four-factor choices
+quadratic trial: 181226 exact character cancellations
+10 rotation meshes: global mean square 1/N, fiber mean square 1
+PASS (finite models only)
