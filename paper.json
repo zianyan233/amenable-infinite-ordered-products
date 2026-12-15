@@ -1,0 +1,23 @@
+{
+  "title": "Infinite ordered products in amenable groups",
+  "authors": [
+    {
+      "name": "Yuanhongde Wang",
+      "orcid": "0009-0002-0915-1481"
+    }
+  ],
+  "date": "2026-12-15",
+  "status": "partial",
+  "license": "MIT",
+  "pdf": "paper/main.pdf",
+  "tex": "paper/main.tex",
+  "abstract": "Partial results on JAMS Question 8.6. The note proves existence of infinite ordered products above an explicit density threshold for every fixed number of factors, and at every positive upper density for three factors under a countability condition on the finite-dimensional unitary dual of a finite-index subgroup. It also identifies an obstruction to a compact projection argument. The unrestricted low-density question remains open.",
+  "problemSources": [
+    {
+      "label": "JAMS 2024 · Kra–Moreira–Richter–Robertson, §8.3, Question 8.6",
+      "url": "https://par.nsf.gov/servlets/purl/10501685#page=43"
+    }
+  ],
+  "aiDisclosure": "AI-assisted research draft.",
+  "verification": "Exact finite replay and Lean 4.33.1 checks of the extraction and final matching implications; the analytic proof is not fully formalized."
+}
