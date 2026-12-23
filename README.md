@@ -1,5 +1,7 @@
 # Infinite ordered products in amenable groups
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25554445.svg)](https://doi.org/10.5281/zenodo.25554445)
+
 **Partial results on JAMS Question 8.6** · Yuanhongde Wang · 15 December 2026
 
 [Research note](paper/main.pdf) · [TeX](paper/main.tex) · [Target](TARGET.md) · [Status and open steps](STATUS.md) · [Audit](REVIEW.md)
